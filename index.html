@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Fuego Burger: hamburguesas, pizzas y combos con delivery en Asunción.">
+  <title>Fuego Burger | Sabor que prende</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=League+Spartan:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header"><a class="brand" href="index.html" aria-label="Inicio"><span class="brand-mark">F</span><span>FUEGO<small>BURGER & PIZZA</small></span></a><nav id="nav"><a class="active" href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="#promos">Promos</a><a href="#nosotros">Nosotros</a></nav><div class="header-actions"><button class="cart-button" data-open-cart aria-label="Abrir carrito">🛍 <span data-cart-count>0</span></button><button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button></div></header>
+  <main>
+    <section class="hero"><div class="hero-shade"></div><div class="hero-content"><span class="eyebrow">🔥 Sabor hecho al fuego</span><h1>Tu antojo<br><em>manda.</em></h1><p>Hamburguesas jugosas, pizzas recién horneadas y papas que no vas a querer compartir.</p><div class="hero-actions"><a class="btn btn-primary" href="menu.html">Ver el menú <span>→</span></a><a class="text-link" href="#populares">Conocé los favoritos ↓</a></div><div class="hero-proof"><div><strong>30–45</strong><span>min delivery</span></div><div><strong>4,9 ★</strong><span>clientes felices</span></div><div><strong>100%</strong><span>hecho al momento</span></div></div></div></section>
+
+    <section class="section" id="populares"><div class="section-heading"><div><span class="kicker">Los más pedidos</span><h2>Favoritos de la casa</h2></div><a href="menu.html">Ver menú completo →</a></div><div class="product-grid" id="popular-grid"></div></section>
+
+    <section class="promo-section" id="promos"><div class="promo-copy"><span class="eyebrow dark">PROMO DE LA SEMANA</span><h2>Doble sabor,<br>cero excusas.</h2><p>2 hamburguesas clásicas + papas grandes + 2 gaseosas.</p><div><strong>Gs. 79.000</strong><s>Gs. 98.000</s></div><button class="btn btn-light" data-add="combo-doble">Pedir esta promo →</button></div><div class="promo-art"><img src="img/combo-doble.jpg" alt="Dos hamburguesas con papas y bebidas del combo doble"><span>AHORRÁ<br><b>20%</b></span></div></section>
+
+    <section class="section info-section" id="nosotros"><div class="story"><span class="kicker">Esto es Fuego</span><h2>Comida honesta.<br>Sabor en serio.</h2><p>Nacimos para hacer fast food sin atajos: carne fresca, pan tostado, ingredientes seleccionados y cada pedido preparado al momento.</p><a class="text-link red" href="menu.html">Quiero probarlo →</a></div><div class="info-grid"><article><span>◷</span><h3>Horarios</h3><p>Lun a Jue · 18:00–00:00<br>Vie a Dom · 18:00–01:00</p></article><article><span>⌖</span><h3>Delivery</h3><p>Asunción y Gran Asunción<br>30–45 minutos aprox.</p></article><article><span>▣</span><h3>Pagá como quieras</h3><p>Efectivo, transferencia, débito y crédito.</p></article><article><span>✦</span><h3>Siempre fresco</h3><p>Tu pedido se prepara cuando lo pedís. Nunca antes.</p></article></div></section>
+  </main>
+  <footer><div class="brand footer-brand"><span class="brand-mark">F</span><span>FUEGO<small>BURGER & PIZZA</small></span></div><p>Av. España 1234 · Asunción, Paraguay</p><div class="footer-links"><a href="menu.html">Menú</a><a href="#promos">Promos</a><a class="footer-whatsapp" href="#" data-whatsapp-contact>Contacto</a></div><p class="credit">Creado por <strong>PixenWeb</strong></p></footer>
+  <a class="whatsapp-float" href="#" data-whatsapp-contact aria-label="Consultar por WhatsApp"></a>
+  <div id="cart-root"></div><div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/productos.js"></script><script src="js/carrito.js"></script><script src="js/script.js"></script>
+</body></html>
